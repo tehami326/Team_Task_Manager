@@ -9,7 +9,14 @@ connectDB()
 
 const app = express()
 
-app.use(cors())
+app.use(cors({
+  origin: [
+    'http://localhost:5173',
+    'https://taskflow-frontend.vercel.app', // update this after Vercel gives you URL
+    /\.vercel\.app$/  // allows ALL vercel.app subdomains
+  ],
+  credentials: true
+}))
 app.use(express.json())
 
 const authRoutes = require('./routes/authRoutes')
