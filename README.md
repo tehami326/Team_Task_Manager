@@ -134,8 +134,8 @@ Owner  → Can delete the project (must be project creator)
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/taskflow.git
-cd taskflow
+git clone https://github.com/tehami326/Team_Task_Manager
+cd teamtaskmanager
 ```
 
 ### 2. Backend setup
